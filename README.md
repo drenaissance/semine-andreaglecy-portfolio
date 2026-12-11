@@ -28,5 +28,9 @@ HTML5, CSS3, vanilla JavaScript (ES6+), JSON, GitHub Pages. No frameworks or lib
 ## Run locally
 `python -m http.server 8000`, then open http://localhost:8000
 
+## Links
+- https://github.com/drenaissance/semine-andreaglecy-portfolio.git
+- https://drenaissance.github.io/semine-andreaglecy-portfolio/
+
 ## Acknowledgements
 Code and illustrations developed with help from Claude (AI).
