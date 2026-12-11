@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css?v=30">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header" id="home">
+      <a class="brand" href="#home">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy"><span class="brand-name" id="brand-name"></span><span class="brand-caption" id="brand-caption"></span></span>
+      </a>
+      <button class="menu-toggle" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+      <nav class="primary-navigation" id="nav"></nav>
+      <button class="icon-button theme-toggle" id="theme-btn" type="button"></button>
+    </header>
+
+    <p class="load-message" id="loading" role="status">Loading portfolio…</p>
+    <div class="error-message" id="error" role="alert" hidden></div>
+
+    <main id="main" hidden>
+      <section class="section-wrap hero" id="hero">
+        <div class="hero-copy" id="hero-copy"></div>
+        <div class="hero-art" id="hero-art"></div>
+      </section>
+      <div class="creative-ribbon" id="ribbon"></div>
+      <section class="about-section" id="about">
+        <div class="section-wrap section-grid">
+          <h2 class="section-title display" id="about-title"></h2>
+          <div class="about-copy" id="about-copy"></div>
+        </div>
+      </section>
+      <section class="section-wrap content-section" id="skills">
+        <div class="section-intro"><h2 class="section-title display" id="skills-title"></h2></div>
+        <div class="skills-grid" id="skills-list"></div>
+      </section>
+      <section class="projects-section content-section" id="projects">
+        <div class="section-wrap">
+          <h2 class="section-title display" id="projects-title"></h2>
+          <div class="project-controls">
+            <div class="filter-list" id="filters"></div>
+            <label class="search-control"><span class="sr-only" id="search-label"></span><input type="search" id="search"></label>
+          </div>
+          <p class="result-count" id="count" role="status"></p>
+          <div class="projects-grid" id="project-list"></div>
+          <p class="empty-state" id="empty" hidden></p>
+        </div>
+      </section>
+      <section class="section-wrap content-section" id="education">
+        <div class="section-intro"><h2 class="section-title display" id="education-title"></h2></div>
+        <div class="education-list" id="education-list"></div>
+      </section>
+      <section class="section-wrap contact-section" id="contact">
+        <div><h2 class="contact-title display" id="contact-title"></h2><p class="contact-copy" id="contact-copy"></p></div>
+        <div class="contact-actions" id="contact-actions"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer"></footer>
+    <button class="back-to-top" id="to-top" type="button" tabindex="-1"></button>
+  </div>
+  <script src="js/script.js?v=16" defer></script>
+</body>
+</html>

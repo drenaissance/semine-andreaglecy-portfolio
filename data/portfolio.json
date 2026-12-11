@@ -1,0 +1,243 @@
+{
+  "personalInfo": {
+    "fullName": "Andrea Glecy A. Semine",
+    "siteTitle": "Andrea Glecy A. Semine | Portfolio",
+    "shortName": "Andrea Glecy",
+    "heroHeading": {
+      "prefix": "Welcome to my",
+      "highlight": "digital space."
+    },
+    "role": "Web Designer/Developer",
+    "tagline": "Curious by nature / Intentional by design",
+    "introduction": "I’m Andrea Glecy A. Semine, an IT student and web designer/developer who enjoys creating clear digital experiences and original graphics.",
+    "image": "./images/profile.jpeg",
+    "imageAlt": "Portrait of Andrea Glecy A. Semine",
+    "ctaText": "Explore selected work",
+    "ctaLink": "#projects",
+    "heroNote": "College student / Aspiring developer",
+    "heroCardCaption": "Code / craft / performance",
+    "heroSideNote": "Ideas into reality / 001",
+    "floatingNotes": [
+      {
+        "symbol": "⌘",
+        "title": "Think",
+        "description": "then make"
+      },
+      {
+        "symbol": "✳",
+        "title": "Build. Secure.",
+        "description": "Create something meaningful."
+      }
+    ],
+    "ribbonWords": [
+      "Code",
+      "Story",
+      "Web Design",
+      "Movement",
+      "Imagination"
+    ],
+    "about": {
+      "headline": "I design and build things for the web.",
+      "introduction": "I’m a 3rd-year Bachelor of Science in Information Technology (BSIT) student specializing in **Web Design, Front-End Development, and Graphic Design**. Using **Figma, Canva, HTML/CSS, and JavaScript**, I love turning ideas into responsive, user-friendly websites that balance strong aesthetics with solid code. Always curious and always learning, I’m continuously sharpening my craft to launch my career in the creative tech industry.",
+      "aimingFor": {
+        "title": "What I’m Aiming For",
+        "description": "To become a well-rounded **Web Designer and Front-End Developer** capable of taking a project from a blank canvas to a fully responsive website. Right now, my focus is on building real-world projects, mastering modern web standards, and continuously leveling up my design and coding workflow to deliver meaningful user experiences."
+      }
+    }
+  },
+  "ui": {
+    "navigationLabel": "Primary navigation",
+    "menuLabel": "Menu",
+    "navigation": [
+      {
+        "label": "Home",
+        "href": "#hero"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Skills",
+        "href": "#skills"
+      },
+      {
+        "label": "Projects",
+        "href": "#projects"
+      },
+      {
+        "label": "Education",
+        "href": "#education"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "sectionTitles": {
+      "about": "About me",
+      "skills": "Skills",
+      "projects": "Projects",
+      "education": "Education",
+      "contact": "Let’s connect"
+    },
+    "loadingMessage": "Loading portfolio…",
+    "loadErrorPrefix": "The portfolio could not load:",
+    "projects": {
+      "filterLabel": "Filter projects",
+      "searchLabel": "Search projects",
+      "searchPlaceholder": "Search projects",
+      "allCategoriesLabel": "All",
+      "countSingular": "{count} project shown",
+      "countPlural": "{count} projects shown",
+      "emptyMessage": "No projects match. Try another word or filter.",
+      "defaultLinkLabel": "View project"
+    },
+    "copyEmail": {
+      "buttonLabel": "Copy email",
+      "successMessage": "Email copied.",
+      "failureMessage": "Copy failed. Select the address and copy it manually."
+    },
+    "theme": {
+      "darkIcon": "☀",
+      "lightIcon": "☾",
+      "switchToLightLabel": "Switch to light theme",
+      "switchToDarkLabel": "Switch to dark theme"
+    },
+    "backToTopLabel": "Back to top",
+    "backToTopIcon": "↑"
+  },
+  "contact": {
+    "email": "semineandreaglecy@gmail.com",
+    "message": "Thanks for taking a look around. Reach out if you’d like to connect, discuss an idea, or learn more about my work."
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/drenaissance",
+      "username": "@drenaissance"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/andrea-glecy-semine-71140a37b",
+      "username": "Andrea Glecy Semine"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Leadership",
+      "items": [
+        "Lifelong student leadership and team guidance",
+        "Project coordination and collaborative problem-solving",
+        "Clear communication and people-centered decision making"
+      ]
+    },
+    {
+      "category": "Web Design",
+      "items": [
+        "Web interface layouts",
+        "Original project graphics",
+        "Color, typography, and visual hierarchy"
+      ]
+    },
+    {
+      "category": "Web Development",
+      "items": [
+        "Responsive page layouts",
+        "HTML and CSS foundations",
+        "Learning front-end development"
+      ]
+    },
+    {
+      "category": "Creative Practice",
+      "items": [
+        "Creative writing and storytelling",
+        "Dance and acting",
+        "Handmade crafts and visual design"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "dates": "2024 — Present",
+      "description": "Currently studying and building strong foundations in web development, UI/UX design, and creative problem-solving—focusing on front-end technologies and crafting user-centered digital experiences."
+    },
+    {
+      "institution": "Magallanes National High School",
+      "program": "Senior High School — Humanities and Social Sciences (HUMSS)",
+      "dates": "2022 — 2024",
+      "description": "Developed strong foundations in communication, critical thinking, political awareness, and philosophical inquiry. This background sharpened my ability to question assumptions, understand diverse human perspectives, and bring deeper meaning and empathy into user-centered web and graphic design."
+    }
+  ],
+  "projects": [
+    {
+      "category": "Web development",
+      "categories": [
+        "Web development",
+        "Web Design"
+      ],
+      "title": "Student Information System",
+      "description": "A student information system interface for bringing campus and student information together in one place, featuring graphics I designed.",
+      "image": "./images/project-student-information-system.png",
+      "imageAlt": "Student Information System homepage with a bright blue campus network design",
+      "technologies": [
+        "Vue 3",
+        "Vue Router",
+        "Vite"
+      ],
+      "link": "https://student-information-system-navy.vercel.app/",
+      "linkLabel": "Live demo"
+    },
+    {
+      "category": "Web development",
+      "categories": [
+        "Web development",
+        "Web Design"
+      ],
+      "title": "Membership Checker",
+      "description": "A membership verification page for checking CSU BAKSU membership using a student ID or full name, with original graphics I designed.",
+      "image": "./images/project-baksu-membership-checker.png",
+      "imageAlt": "CSU BAKSU membership verification screen with an ID or full-name search field",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/drenaissance/CSU-BAKSU-Membership-Checker-",
+      "linkLabel": "View repository"
+    },
+    {
+      "category": "Web Design",
+      "categories": [
+        "Web Design"
+      ],
+      "title": "Caraga Explore",
+      "description": "A Figma-designed travel discovery experience for exploring Caraga's islands, waterfalls, forests, and cultural destinations.",
+      "image": "./images/project-caraga-explore.webp",
+      "imageAlt": "Caraga Explore landing page featuring a dramatic coastal landscape, destination search, and travel planning",
+      "technologies": [
+        "Figma"
+      ],
+      "link": "https://shop-flat-47233766.figma.site",
+      "linkLabel": "View live site"
+    },
+    {
+      "category": "Web Design",
+      "title": "HANAP",
+      "description": "A campus lost-and-found design concept for reporting missing belongings, sharing found items, and helping reconnect the community.",
+      "image": "./images/project-hanap-lost-found.png",
+      "imageAlt": "HANAP Lost & Found design with a campus welcome page and sign-in form",
+      "technologies": [
+        "Figma"
+      ],
+      "link": "https://github.com/drenaissance/HANAP.git",
+      "linkLabel": "View repository"
+    }
+  ],
+  "footer": {
+    "statement": "Designed with intent · built with curiosity.",
+    "copyright": "© 2026 Andrea Glecy A. Semine"
+  }
+}
