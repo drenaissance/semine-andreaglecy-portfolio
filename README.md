@@ -32,5 +32,3 @@ HTML5, CSS3, vanilla JavaScript (ES6+), JSON, GitHub Pages. No frameworks or lib
 - https://github.com/drenaissance/semine-andreaglecy-portfolio.git
 - https://drenaissance.github.io/semine-andreaglecy-portfolio/
 
-## Acknowledgements
-Code and illustrations developed with help from Claude (AI).
