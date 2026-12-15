@@ -234,6 +234,25 @@
       ],
       "link": "https://github.com/drenaissance/HANAP.git",
       "linkLabel": "View repository"
+    },
+    {
+      "category": "Web development",
+      "categories": [
+        "Web development",
+        "Web Design"
+      ],
+      "title": "Live Evaluation Test Project",
+      "description": "A dynamically rendered project added directly via portfolio.json during evaluation.",
+      "image": "./images/project-hanap-lost-found.png",
+      "imageAlt": "Preview image for the live evaluation test project",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": "https://github.com/drenaissance",
+      "linkLabel": "View repository"
     }
   ],
   "footer": {
